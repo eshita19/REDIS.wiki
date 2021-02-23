@@ -10,7 +10,7 @@
    - get myKey myVal
    - set myKey mYVal ex 10 (Expiry 10 seconds)
    - set myKey mYVal (XX/NX)(Existing/Non existing)
- ### List: https://redis.io/commands#list
+ ### List: https://redis.io/commands#list (Ordered Collection)
    - lpush myList 1
    - lpush myList 2
    - rpush myList3
