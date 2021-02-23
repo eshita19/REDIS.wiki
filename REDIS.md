@@ -5,9 +5,9 @@
   - Go to src folder and run ./redis-server
   - Go to src folder and run ./redis-cli
 ## Datatypes:
- ### String
+ ### String : https://redis.io/commands#string
    - set myKey mYVal
    - get myKey myVal
    - set myKey mYVal ex 10 (Expiry 10 seconds)
-   -  set myKey mYVal (XX/NX)(Existing/Non existing)
+   - set myKey mYVal (XX/NX)(Existing/Non existing)
 
